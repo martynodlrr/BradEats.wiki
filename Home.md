@@ -1,5 +1,3 @@
-Welcome to the UberEats-Clone wiki!
-
 MVP Features:
   - Restaurants
       - Users should be able to view all restaurants for delivery.
