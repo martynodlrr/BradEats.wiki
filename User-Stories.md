@@ -42,7 +42,7 @@
 
 ### Create Restaurants
 
-* As a logged in user, I want to be able to post new FauxTweets.
+* As a logged in user, I want to be able to create new restaurants.
   * When I'm on the `/new-restaurant` page:
     * I can fill out a form with the information to create a new restaurant such as its name, restaurant logo/image, location, and menu items
 
@@ -61,14 +61,44 @@
 
 ### Updating Restaurants
 
-* As a logged in user, I want to be able to edit my Restaurants by clicking an Edit button associated with the Restaurant 
+* As a logged in user, I want to be able to edit my restaurants by clicking an Edit button associated with the restaurant 
   * When I'm on the `/restaurants/:id`, or `/users/:id/restaurants` pages:
-    * I can click "Edit" to make permanent changes to Restaurants I have posted.
-      * So that I can fix any errors I make in my Restaurants.
+    * I can click "Edit" to make permanent changes to the restaurants I have posted.
+      * So that I can fix any errors I make in my restaurants listing.
 
 ### Deleting Restaurants
 
-* As a logged in user, I want to be able to delete my Restaurants by clicking a Delete button associated with the Restaurant 
-  * When I'm on the `/Restaurants/:id`, or `/users/:id/restaurants` pages:
-    * I can click "Delete" to permanently delete a Restaurant I have posted.
-      * So that when I realize I shouldn't have publicly announced/released my Restaurant I can remove it
+* As a logged in user, I want to be able to delete my restaurants by clicking a Delete button associated with the restaurant 
+  * When I'm on the `/restaurants/:id`, or `/users/:id/restaurants` pages:
+    * I can click "Delete" to permanently delete a restaurant I have posted.
+      * So that when I realize I shouldn't have publicly announced/released my restaurant I can remove it
+
+## Reviews
+
+### Create Reviews
+
+* As a logged in user, I want to be able to post new Reviews.
+  * When I'm on the `/restaurants/:id` page I should be able to click a new Review button that pops up a modal that includes a form to put my review:
+    * I can fill out a form with the information to create a new review such as the number of stars and a description of the review
+
+### Viewing Reviews
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of all the reviews a restaurant has 
+  * When I'm on the `/restaurants` page:
+    * I should be able to view the number of reviews a restaurant has and their average rating
+  * When I'm on the `/restaurants/:id` page:
+    * I should be able to see all the reviews for a given restaurant, including their description and rating, and who it was made by
+
+### Updating Reviews
+
+* As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Restaurant
+  * When I'm on the `/restaurants/:id` my review should have an edit button that pops up a modal that includes a form that is prepopulated with the current information to be edited:
+    * I can click "Edit" to make permanent changes to Reviews I have posted.
+      * So that I can fix any errors I make in my Review.
+
+### Deleting Reviews
+
+* As a logged in user, I want to be able to delete my Reviews by clicking a Delete button associated with the Restaurant 
+  * When I'm on the `/restaurants/:id` my review should have an delete button that pops up a modal that includes a confirmation to make sure the user really wants to delete their review:
+    * I can click "Delete" to permanently delete a Review I have posted.
+      * So that when I realize I experienced a change in my order/delivery I am able to change my review to reflect that change.
