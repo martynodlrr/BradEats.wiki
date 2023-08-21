@@ -20,6 +20,12 @@ MVP Features:
       - Users should be able to update menu items on their restaurants.
       - Users should be able to delete menu items from their restaurants.
 
-Additional features:
+Additional Bonus Features:
   - Tracking
      - Users can view the real time location of the delivery driver using WebSockets
+  - Search
+     - Users should be able to search for restaurants.
+     - Users should be able to view the results of their search.
+  - Past Order/Reorder
+     - Users should be able to view their past orders.
+     - Users should be able to reorder any of their past orders.
