@@ -119,10 +119,6 @@
     * I should be able to view the items that I have added to my cart including their individual price, fees,taxes, etc, and the total price
     * The user should see a confirmation button to proceed with their order (COMING SOON DOESNT WORK)
 
-### View all products in the cart
-  
-
-
 ## Menu Items
 
 ### Add menu items to their restaurants
