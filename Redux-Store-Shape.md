@@ -1,6 +1,10 @@
 ```js
 store = {
-  session: {},
+  session: {
+    user: {
+      userData
+    }
+  },
   Restaurants: {
     restaurants: {
       [restaurantsId]: {
