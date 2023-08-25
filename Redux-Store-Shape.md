@@ -17,7 +17,7 @@ store = {
     },
   },
   shoppingCart: {
-    item: {
+    items: {
       [itemId]: {
         itemData
       }
