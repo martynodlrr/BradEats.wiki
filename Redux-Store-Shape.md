@@ -21,12 +21,10 @@ store = {
     },
   },
   shoppingCart: {
-               [
     items: {
       [itemId]: {
         itemData
       }
     },
-   ]
   },
 };
